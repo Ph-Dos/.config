@@ -38,7 +38,8 @@ eval $(opam env)
 export GOPATH=$HOME/code/go
 export PATH="$GOPATH/bin:$PATH"
 export PATH="/Users/ink/.local/bin:$PATH"
-export PATH="$HOME/.elan/env:$PATH"
+export PATH="$HOME/.elan/bin:$PATH"
+export PATH="$HOME/.rokit/bin:$PATH"
 source "$HOME/.cargo/env"
 
 # command history
